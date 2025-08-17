@@ -1,0 +1,183 @@
+li{
+            list-style:none;
+}
+    
+
+#navbar{
+    background-image:url(./media/first1.avif);
+    background-position: center;
+    background-size: cover;
+    height:1100px;
+    position: sticky;
+     z-index: 1000;
+    
+}
+
+
+
+
+
+
+#imgcon{
+    padding-top:  800px;
+}
+
+.navbarlogo {
+            font-size: 1.5rem;
+            font-family: "Playfair Display", serif;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #040101;
+            opacity: 1;
+            transition: opacity 0.3s ease;
+        }
+
+
+        .hero-logo {
+            font-family: "Playfair Display", serif;
+            font-size: 20rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            transition: all 0.5s ease;
+            position: absolute;
+            top:30%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .hero-logo.shrink {
+            font-size: 1.5rem;
+            top: 30px; /* Adjust to align with navbar */
+            left: 20px;
+            transform: none;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .navbar-nav {
+                flex-direction: column;
+                padding: 10px;
+            }
+            .navbar-nav li {
+                margin: 10px 0;
+            }
+            .hero-logo {
+                font-size: 4rem;
+            }
+            .hero-logo.shrink {
+                font-size: 1.2rem;
+                top: 15px;
+                left: 15px;
+            }
+        }
+
+        #house{
+            font-family: "Playfair Display", serif;
+            text-align: center;
+        }
+
+        
+
+        /* 2 img section */
+
+        .image-container {
+    position: relative; /* Positioning context for text and button */
+    
+}
+
+#img{
+    height: 800px;
+}
+.image-text {
+    position: absolute;
+   top: 80%;/* Slightly higher to make space for button */
+    left: 45%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+   font-family: 'Montserrat', sans-serif;
+   
+   
+    /* text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); */
+}
+.image-button {
+    position: absolute;
+    top: 90%; /* Below the text */
+    left: 45%;
+    transform: translate(-50%, -50%);
+    /* background-color: #000; Black background for Gucci style */
+    background-color: rgba(213, 208, 208, 0.279);
+    color: #fff; /* White text */
+    border: 1px solid #ffffff; /* Gold border */
+    padding: 10px 20px;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+    text-decoration: none; /* Remove underline */
+}
+.image-button:hover {
+    
+    color: #000;
+}
+@media (max-width: 768px) {
+    .image-text {
+        font-size: 1.5rem;
+    }
+    .image-button {
+        font-size: 0.9rem;
+        padding: 8px 16px;
+    }
+}
+
+
+/* services */
+#service{
+    padding-top: 50px;
+}
+
+.video-container{
+
+    margin: 10px;
+}
+
+.service-section{
+    margin-top: 50px;
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+.video-text{
+    font-size: 0.9rem;
+    font-weight:bold;
+    text-align: center;
+}
+
+#under{
+    color: #000;
+    
+    
+}
+
+.form-label {
+            color: #ccc;
+        }
+        .form-control {
+            background-color: #333;
+            color: #fff;
+            border: 1px solid #ccc;
+        }
+        .form-control::placeholder {
+            color: #999;
+        }
+
+
+        .last{
+            text-align: center;
+            font-family: "Playfair Display", serif;
+            font-size: 20rem;
+            color: #fffdfd;
+            margin-top: 50px;
+        }
+

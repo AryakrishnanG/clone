@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <style>
+        li{
+            list-style:none;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUCCI</title>
+    
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <!-- google font -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Special+Gothic+Expanded+One&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Special+Gothic+Expanded+One&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+
+    <!-- Font awesom -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+     <!-- BOOTSTRAP -->
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+    </head>
+
+
+
+<body>
+    <div>
+                                     <!-- navbar -->
+        <div id="navbar">
+            <nav >
+                <ul id="navbar1" class=" d-flex justify-content-between align-items-center p-3 bg-light text-black fixed-top">
+                    <li><i class="fa-solid fa-plus"></i>Contact us</li>
+                    <li class="navbarlogo">GUCCI</li>
+
+                    <div class="d-flex gap-3">
+                        <li><i class="fa-solid fa-bag-shopping"></i></li>
+                        <li><i class="fa-regular fa-user"></i></li>
+                        <li><i class="fa-solid fa-magnifying-glass"></i></li>
+                        <li><i class="fa-solid fa-bars"></i> Menu</li>
+                    </div>
+                </ul>
+            </nav>
+
+
+            <!-- HERO SECTION -->
+            <div id="hero">
+                <div class="hero-logo">GUCCI</div>
+            </div>
+
+            <!-- shop now -->
+
+            <div id="imgcon" class="d-flex justify-content-center flex-column align-items-center">
+                <h1 class="text-white">Handbags</h1>
+                <button class="p-3">SHOP NOW</button>
+            </div>
+        </div>
+
+        <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+        <!-- SCROLL ANIMATION SCRIPT -->
+
+         <script>
+        window.addEventListener('scroll', function() {
+            const heroLogo = document.querySelector('.hero-logo');
+            const navbarLogo = document.querySelector('.navbar-logo');
+            const scrollPosition = window.scrollY;
+
+            // Adjust scroll threshold as needed (e.g., 100px from top)
+            if (scrollPosition > 100) {
+                heroLogo.classList.add('shrink');
+                navbarLogo.classList.add('visible');
+            } else {
+                heroLogo.classList.remove('shrink');
+                navbarLogo.classList.remove('visible');
+            }
+        });
+    </script>
+
+            <!-- curated by the house -->
+       <div>
+            <h1 id="house" class="p-5">Curated by the House</h1>
+            <div class="container">
+                    <div class="row">
+                        <div class="col-3">
+                            <img class="img-fluid h-100" src="https://images.vs-static.com/MrGp6f93yAdDqTKJiUSJnXhCmeY=/0x560:2240x2800/1900x0/Gucci_Blondie_4cdfcb5108/Gucci_Blondie_4cdfcb5108.webp" alt="">
+                            <h6 style="text-align:center" class="p-3">Women's Shoulder Bags</h6>
+                        </div>
+
+                        <div class="col-3">
+                            <img  class="img-fluid h-100" src="https://media.gucci.com/dynamic/b3c8/yFkysMNhWNJZMzDBe_d2H0wPHR+_rarNJDS_jj3ZgC+9+uvHeZGGWsoToemElIR5BAFPbIKPs+bvxK9gcR5as1SwO2c9DrhlVVLUlAdlCGtCFe0ivqbEe7HsC7rsb0t+aOatOEeE9lhGfzhb6QeENH2nQ0qHHVs8GCWrC6x9p0nhQehQ3hhJuvcd5ZooJIAztwcgz+W5EUbQsQvFkcCHb1y9aAwNvMB9SDY2JjPd64f_GWZNKkqPH1HYtI9HGWFZ_xEhzAYqH444xJvlOfLeDAQ_vB4fDQDSDSQUXoU085NG7PfEhxQoXZyNuy4YPr9ynKoAYpBg+uyua06+WJKfLWLDn2nlsB9cgzecIK60N6g=/HP_Portrait_Gucci-LIDO-STILL-LIFE-APR25-56-GUCCI-05-03-25-0065-v3a_001_Default.png" alt="">
+                            <h6 style="text-align:center" class="p-3">Women's Summer Shoes</h6>
+                        </div>
+
+                        <div class="col-3">
+                            <img  class="img-fluid h-100"  src="https://i.pinimg.com/236x/2e/42/52/2e4252182e6fbfbd4322cfc77e0151e6.jpg" alt="">
+                            <h6 style="text-align: center;" class="p-3">Men's Summer Shoes</h6>
+                        </div>
+
+                        <div class="col-3">
+                            <img class="img-fluid h-100"  src="https://i.pinimg.com/736x/27/95/5d/27955d50da318265f45c01a60fe1fa75.jpg" alt="">
+                            <h6 style="text-align: center;" class="p-3">Men's Bag</h6>
+                        </div>
+
+                        
+                    </div>
+            </div> 
+
+                <!-- Two img -->
+
+            <div style="padding-top: 150px;">
+                <div class="container">
+                    <div class="row">
+
+                        
+
+                        <div class="col-6">
+                            <div class="image-container">
+                                <img id="img"  class="img-fluid" src="https://media.gucci.com/dynamic/b3c8/AKX0BNi2sgKI+IGNjN3wBUG_MsTaV6DxclVRHb3je1ipoRgpjxYtNMGWYm_z9m6rwoB+t+4FQCG+suKzlyyqEQw3i+ZhbWRzGzERebtqnUUjY9BLpNtk9kPpEp2cLBwwrFUMkfCeeuHkQdmb_+mZOVg+qfelqQfwVb9UN9d5nvfVvxxqUYuCY7M2HbRnY51yr9gbv8TgA+RaFez7MEWzzAWkWeBfqQwVqEul+FVyfusHo9mP58Mdk77Jgij6geWQ6E9BnOiodSsXO5Xcye3XkP7Su42MY3+Ag6yhvKhICJfVDhg16UsQzoUtj4El274wXJ6D35RlihDo39+8Yh11ooopy0MXHr5X0AI4VUMlLnE=/HP_Portrait_Gucci-LIDO-TIERI-APR25-024D-06-JIM2-8bit-JIM3-EXT_001_Default.png" alt="Gucci Hoodie">
+                                <h3 class="image-text">Gucci Lido For Him</h3>
+                                <a class="image-button" href="">GUCCI LIDO</a>
+                            </div>
+                        </div>
+
+                        <div class="col-6">
+                            <div class="image-container ">
+                                <img id="img"  class="img-fluid " src="https://vmagazine.com/wp-content/uploads/2025/06/OFFICIAL-CROP_250527000090950036-819x1024.jpg" alt="Gucci Hoodie">
+                                <h3 class="image-text">GG Monogram Selection</h3>
+                                <a class="image-button" href="https://www.gucci.com/us/en/ca/special/gucci-logo/women-c-gucci-logo-women">SHOP THE SELECTION</a>
+                            </div>
+                        </div>
+    
+    
+                       
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- GUCCI SERVICE -->
+
+            <div class="service-section">
+                <h1 style="text-align: center;">GUCCI SERVICES</h1>
+                        <div class="container" id="service">
+                            <div class="row">
+    
+                                    <div class="col-4">
+                                            <div class="video-container">
+                                                <video class="img-fluid" autoplay muted loop playsinline>
+                                                <source src="./media/main.mp4" type="video/mp4">
+                                                
+                                                </video>
+                                                <h3 class="video-text pt-3" >PERSONALISATION</h3>
+                                                <p class="pt-3" style="text-align: justify; margin-bottom:90px;">Emboss select bags, luggage, belts, leather accessories, and items from the pet’s collection with initials to create a truly unique piece.</p>
+                                                <div style="text-align:center"><a id="under" class="under1"  href="https://www.gucci.com/us/en/nst/monogramming">Discover the collection</a></div>
+                                            </div>
+                                    </div>
+    
+                                    <div class="col-4">
+                                            <div class="video-container">
+                                                <video class="img-fluid" autoplay muted loop playsinline>
+                                                <source src="./media/main.mp4" type="video/mp4">
+                                               
+                                                </video>
+                                                
+                                                <h3 class="video-text pt-3">BOOK AN APPOINMET</h3>
+                                                <p class="pt-3" style="text-align: justify; margin-bottom:40px;">Enjoy priority access to the boutique of your choice at the time and date that suits you. When you arrive, your Client Advisor will guide you through a hand-picked selection of pieces for you to try-on and style.</p>
+                                                 <div style="text-align: center;"><a id="under" href="https://www.gucci.com/us/en/store?filters=your_private_appointment">Book an instore Appoinment</a></div>
+                                            </div>
+                                    </div>
+
+                                    
+    
+                                    <div class="col-4">
+                                            <div class="video-container">
+                                                <video class="img-fluid" autoplay muted loop playsinline>
+                                                <source src="./media/main2.mp4" type="video/mp4">
+                                               
+                                                </video>
+                                                <h3 class="video-text pt-3">COLLECT IN STORE</h3>
+                                                <p class="pt-3" style="text-align:justify; margin-bottom:100px;">Order online and collect your order from your preferred Gucci boutique.</p>
+                                                 <div style="text-align: center;"><a id="under"  href="https://www.gucci.com/us/en/nst/collect-in-store">Discover</a></div>
+                                            </div>
+                                    </div>
+    
+                            </div>
+    
+                        </div>
+            </div>
+                            
+
+                            
+
+    
+               
+        </div>
+
+
+
+  
+
+
+
+
+        
+
+        
+
+
+        
+    </div>
+
+
+    <!-- footer -->
+    <footer>
+        <div class="bg-black text-white text-center pt-5 mt-5">
+            <p style="font-weight:bold;">SIGN UP FOR GUCCI UPDATES</p>
+            <h3 style="font-family: 'Montserrat', sans-serif;">Get exclusive updates on the collection's launch, </>
+            <h3 style="font-family: 'Montserrat', sans-serif;">personalized communication and the House's latest news.</h3>
+                <h6>subscribe</h6>
+
+                <div class="container-fluid mt-5">
+                <div class="row">
+                    <div class="col-4">
+                        <ul>
+                            <li class="mb-4">May we help you</li>
+                            <div style="text-decoration:underline">
+                                <li>Contact us</li>
+                                <li>My Order</li>
+                                <li>FAQs</li>
+                                <li>Email Unsubscribe</li>
+                                <li>Sitemap</li>
+                            </div>
+                        </ul>
+                    </div>
+                    <div class="col-4">
+                       
+                            <li class="mb-4">The Company</li>
+                            <div style="text-decoration:underline">
+                                <li>About GUCCI</li>
+                                <li>Gucci Equilibrium</li>
+                                <li>Code of Ethics</li>
+                                <li>Careers</li>
+                                <li>Legal</li>
+                                <li>Privacy & Cookie Policy</li>
+                                <li>COOKIES SETTINGS</li>
+                                <li>Corporate Information</li>
+                            </div>
+                       
+                    </div>
+                    <div class="col-4">
+                                            <div class="container mt-5">
+                                            <h5 style="color: darkgray;">STORE LOCATION</h5>
+                                            <div class="mb-3">
+                                                <label for="countryCity" class="form-label">Country/Region, City</label>
+                                                <input type="text" class="form-control" id="countryCity" placeholder="Enter Country/Region, City">
+                                            </div>
+                                                <h6 style="color: darkgrey;">SIGN UP FOR GUCCI UPDATES</h6>
+
+                                                <div class="mb-3">
+                                                    <label for="email" class="form-label">Email</label>
+                                                    <input type="email" class="form-control" id="email" placeholder="Enter Email">
+                                                </div>
+                                                <div class="mb-3">
+                                                    <label for="countryRegion" class="form-label">COUNTRY/REGION</label>
+                                                    <select class="form-select" id="countryRegion">
+                                                        <option>United States</option>
+                                                        <!-- Add more countries as needed -->
+                                                    </select>
+                                                </div>
+                                        </div>
+    
+
+                    </div>
+                    <div class="col-4">
+                        <ul>
+                            <li>GUCCI SERVICES</li>
+                            <div style="text-decoration: underline;">
+                                <li>Discover Our Services</li>
+                                <li>Book an Appoinmet</li>
+                                <li>Collect In Store</li>
+                            </div>
+                        </ul>
+                    </div>
+                </div>
+                <p style="float:left; margin-top:30px;">© 2016 - 2025 Guccio Gucci S.p.A. - All rights reserved. SIAE LICENCE # 2294/I/1936 and 5647/I/1936</p>
+                <h1 class="last">GUCCI</h1>
+        </div>
+
+
+        </div>
+
+        
+    </footer>
+    
+</body>
